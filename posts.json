@@ -67,7 +67,13 @@
     "https://ssiddhant3030.substack.com/p/sangam-scout-model-trial-case-study"
    ]
   ],
-  "topic": "ai"
+  "topic": "ai",
+  "feature": {
+   "order": 2,
+   "image": "assets/post-model-trial.jpg",
+   "headline": "Same agent, two models, one nine times cheaper",
+   "alt": "Case study cover: Anthropic models vs DeepSeek for NGO research"
+  }
  },
  {
   "title": "Write down the why: nine weeks of giving Claude a memory",
@@ -78,7 +84,13 @@
     "https://ssiddhant3030.substack.com/p/write-down-the-why-nine-weeks-of"
    ]
   ],
-  "topic": "ai"
+  "topic": "ai",
+  "feature": {
+   "order": 3,
+   "image": "assets/post-memory.jpg",
+   "headline": "Correct Claude once, and write down why",
+   "alt": "Diagram: a correction becomes a note that every later session reads"
+  }
  },
  {
   "title": "How tracing every run became our path to self-improving AI agents",
@@ -119,7 +131,13 @@
     "https://ssiddhant3030.substack.com/p/less-is-more-what-pruning-context"
    ]
   ],
-  "topic": "ai"
+  "topic": "ai",
+  "feature": {
+   "order": 1,
+   "image": "assets/post-context.jpg",
+   "headline": "Give an agent less to read, and it answers better",
+   "alt": "A dark chart titled More context, worse answers: accuracy dips in the middle of the context"
+  }
  },
  {
   "title": "Can AI Help Nonprofits Find the Right Funders? Lessons from Building AI Agents",
@@ -163,7 +181,13 @@
     "https://ssiddhant3030.substack.com/p/inside-a-chat-with-data-turn-the"
    ]
   ],
-  "topic": "ai"
+  "topic": "ai",
+  "feature": {
+   "order": 4,
+   "image": "assets/post-agent-loop.jpg",
+   "headline": "A workflow is a train. An agent is a hiker",
+   "alt": "Drawing of a train on a fixed track beside a hiker choosing a path"
+  }
  },
  {
   "title": "The Game That Kept Me Going",

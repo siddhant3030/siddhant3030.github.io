@@ -101,8 +101,8 @@
     // Where the threads sit for each section: shape, x, y, scale, opacity, turn, tilt, colour
     const BLUE = [.55, .69, 1], SAND = [.95, .76, .56], CORAL = [1, .52, .39], PEARL = [.93, .86, .8];
     const looks = {
-      top: [0, 0, .27, .9, 1, -.12, .1, CORAL], backend: [1, .86, 0, .6, 1, .62, .42, BLUE], data: [2, -.88, 0, .62, 1, .2, .12, SAND],
-      ai: [3, .84, 0, .7, 1, .5, .3, CORAL], work: [3, .66, .3, .9, 0, .9, .3, CORAL], writing: [4, 0, -.68, 1, 0, 0, .35, PEARL], resources: [4, 0, -.68, 1, 0, 0, .35, CORAL], contact: [4, 0, -.68, 1, .8, 0, .35, CORAL]
+      top: [0, 0, .27, .9, 1, -.12, .1, CORAL], intro: [0, 0, 0, 1.05, .16, .1, .1, PEARL], backend: [1, .86, 0, .6, 1, .62, .42, BLUE], data: [2, -.88, 0, .62, 1, .2, .12, SAND],
+      ai: [3, .84, 0, .7, 1, .5, .3, CORAL], strengths: [3, .84, .2, .8, 0, .7, .3, CORAL], work: [3, .66, .3, .9, 0, .9, .3, CORAL], writing: [4, 0, -.68, 1, 0, 0, .35, PEARL], resources: [4, 0, -.68, 1, 0, 0, .35, CORAL], contact: [4, 0, -.68, 1, .8, 0, .35, CORAL]
     };
     const stops = Object.entries(looks).map(([id, v]) => ({ el: document.getElementById(id), v }));
     const labels = [...document.querySelectorAll('.tag')], at = [Q, S, R[0], A];
