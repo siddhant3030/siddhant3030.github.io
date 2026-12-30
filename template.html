@@ -5,127 +5,77 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Siddhant Singh</title>
 <meta name="description" content="Siddhant Singh builds AI agents and data systems for nonprofits. Career, projects and all published writing.">
+<meta name="theme-color" content="#0f0c0c">
 <meta property="og:title" content="Siddhant Singh">
 <meta property="og:description" content="From Elixir backends to data pipelines to AI agents. Career, projects and writing.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://siddhant3030.github.io/">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
-<style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#0e1116);--ink:light-dark(#111,#f3f3f0);--soft:light-dark(#595959,#a9adb5);--rule:light-dark(#d9d9d9,#30353e);--blue:#1450d2;--red:#cf2620;--amber:#ffb400;--l-blue:light-dark(#1450d2,#5b8dff);--l-red:light-dark(#d92a23,#ff5a50)}
-*,::before{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
-a{color:inherit;text-underline-offset:3px;text-decoration-thickness:1px}a:hover{text-decoration-thickness:3px}
-:focus-visible{outline:3px solid currentColor;outline-offset:3px}
-h1,h2,h3,p,ul{margin:0}ul{padding:0;list-style:none}
-h1,h2{font-weight:800;line-height:1.05;letter-spacing:-.025em;text-wrap:balance}
-h1{font-size:clamp(32px,5.4vw,64px)}h2{font-size:clamp(32px,4vw,48px)}h3{font-size:21px;line-height:1.2;font-weight:800}
-.band{padding:clamp(48px,6vw,88px) max(5vw,16px)}.in{max-width:1240px;margin:auto}
-nav{display:flex;flex-wrap:wrap;gap:0 24px;font-weight:600}nav a{padding:10px 0;text-decoration:none}nav a:hover{text-decoration:underline}
-header{padding:16px max(5vw,16px) clamp(24px,4vw,48px)}
-.top{display:flex;justify-content:space-between;align-items:end;gap:24px 48px;margin:clamp(20px,3.5vw,44px) 0 clamp(20px,3vw,36px)}
-.who h1{white-space:nowrap}.who{flex:none;display:flex;gap:22px;align-items:center}.who img{width:92px;height:92px;border-radius:50%;flex:none}
-.top p{max-width:30em;font-size:19px;line-height:1.45}
-.map{display:block;width:100%;height:auto;overflow:visible}.tall{display:none}
-.map path{fill:none;stroke-width:14;stroke-linejoin:round;stroke-linecap:round}
-.l-backend{stroke:var(--l-blue)}.l-data{stroke:var(--l-red)}.l-ai{stroke:var(--amber)}
-.map .plan{stroke:var(--ink);stroke-width:3;stroke-dasharray:1 10}
-.stop{fill:var(--bg);stroke:var(--ink);stroke-width:4}.stop.change{stroke-width:6}.plan-stop{stroke-dasharray:4 4;stroke-width:3}
-.train{fill:#fff}
-.map text{fill:var(--ink);font-size:16px}.map .n{font-weight:800}.map .w{fill:var(--soft);font-size:15px}.map .line{font-size:19px;font-weight:800}
-.map a:hover .n{text-decoration:underline}.map a:hover .stop{fill:var(--ink)}
-.backend{background:var(--blue);color:#fff}.data{background:var(--red);color:#fff}.ai{background:var(--amber);color:#111}
-.leg{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:32px 64px}
-.leg>div:first-child{position:sticky;top:40px;align-self:start}.leg>div:first-child p{margin-top:18px;max-width:30em}
-.roles li{padding:18px 0;border-top:2px solid}.roles li:last-child{padding-bottom:0}
-.roles span{display:block;font-weight:600;margin:2px 0 6px}
-.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 48px;margin-top:clamp(36px,5vw,64px);padding-top:24px;border-top:2px solid}
-.figs b{display:block;font-size:clamp(36px,5vw,60px);line-height:1;letter-spacing:-.03em;font-weight:800;margin-bottom:8px}
-.work{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 64px;margin-top:32px}
-.work li{border-top:2px solid;padding:20px 0 30px}.work p{margin:8px 0 10px}.work small{font-size:15px;color:var(--soft)}
-.links a{display:inline-block;font-weight:600;margin-right:18px;padding:6px 0}
-.tools{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 8px}
-button,input{font:600 16px Figtree,system-ui,sans-serif;min-height:44px;border-radius:22px;border:2px solid var(--ink);background:none;color:inherit;padding:0 18px}
-button{cursor:pointer}button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
-input{flex:1 1 220px;border-radius:6px;font-weight:400}input::placeholder{color:var(--soft);opacity:1}
-.year{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,10fr);gap:24px;border-top:2px solid;padding-top:18px;margin-top:30px}
-.year h3{font-size:34px;line-height:1}
-.year li{display:grid;grid-template-columns:14px 62px minmax(0,1fr);gap:14px;padding:9px 0;align-items:start}
-.year li::before{content:"";width:14px;height:14px;border-radius:50%;margin-top:6px;border:4px solid var(--soft)}
-.year li[data-t=ai]::before{border-color:var(--amber)}.year li[data-t=data]::before{border-color:var(--l-red)}.year li[data-t=backend]::before{border-color:var(--l-blue)}
-time{color:var(--soft);font-variant-numeric:tabular-nums}.t{font-weight:600;text-decoration:none}.t:hover{text-decoration:underline}
-.year small{display:block;font-size:15px;color:var(--soft)}[hidden]{display:none!important}
-.notes{background:light-dark(#efefec,#191d24)}
-.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 56px;margin-top:30px}
-.cols h3{margin-bottom:10px}.cols li{padding:7px 0}.cols li small{display:block;font-size:15px;color:var(--soft)}
-footer{background:#111;color:#fff}footer .links{margin-top:20px;font-size:19px}
-@media(max-width:860px){.leg>div:first-child{position:static}.wide{display:none}.tall{display:block;max-width:430px}.top{display:block}.top p{margin-top:18px}.leg,.work,.cols{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:560px){nav{gap:0 13px;font-size:15px}.who{gap:16px}.who img{width:68px;height:68px}.figs,.year{grid-template-columns:minmax(0,1fr)}.year{gap:8px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.train{display:none}}
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&family=Italiana&display=swap" rel="stylesheet">
+<link href="assets/style.css" rel="stylesheet">
 </head>
 <body>
-<header><div class="in">
-<nav aria-label="Main"><a href="#backend">Career</a><a href="#work">Work</a><a href="#writing">Writing</a><a href="#resources">Resources</a><a href="#contact">Contact</a></nav>
-<div class="top">
-<div class="who"><img src="assets/siddhant.jpg" width="92" height="92" alt="Siddhant Singh, smiling, outdoors"><h1>Siddhant Singh</h1></div>
-<p>I build AI agents and data systems for nonprofits, and write about what breaks. I got here by changing lines twice.</p>
-</div>
-{{MAP}}
-</div></header>
+<canvas id="threads" aria-hidden="true"></canvas>
+<div aria-hidden="true"><div class="tag"><span>Question</span></div><div class="tag"><span>Supervisor</span></div><div class="tag up"><span>Researchers</span></div><div class="tag"><span>Cited answer</span></div></div>
+<nav aria-label="Main"><div class="in"><a href="#backend">Career</a><a href="#work">Work</a><a href="#writing">Writing</a><a href="#resources">Resources</a><a href="#contact">Contact</a></div></nav>
 <main>
-<section class="band backend" id="backend"><div class="in leg">
-<div><h2>I started in backend, with Elixir</h2><p>My first plan was a PhD in astrophysics. I went to work instead, and spent three years on servers, sockets and billing systems.</p></div>
-<ul class="roles">
-<li><h3>Software developer, Glific</h3><span>Project Tech4Dev, June to October 2022</span>Features in Elixir for a WhatsApp platform used by 100+ NGOs, and a live civic-issue dashboard in R and Shiny.</li>
-<li><h3>Software developer, Zuppler</h3><span>July 2021 to May 2022</span>Discount, billing and subscription services, with usage reports for enterprise customers.</li>
-<li><h3>Product engineer, Functionary Labs</h3><span>November 2020 to June 2021</span>A template automation product with PDF export.</li>
-<li><h3>Elixir developer, Aplomb Tech</h3><span>July 2019 to October 2020</span>Moved a client’s Node.js system to Elixir.</li>
-<li><h3>B.Tech, Information Technology</h3><span>Army Institute of Technology, Pune, 2013 to 2017</span></li>
-</ul></div></section>
+<header id="top"><div class="in">
+<h1>Siddhant <br>Singh</h1>
+<p class="lead">I build AI agents and data systems for nonprofits, and write about what breaks.</p>
+<p class="new">Latest post: {{LATEST}}</p>
+</div></header>
 
-<section class="band data" id="data"><div class="in">
-<div class="leg">
-<div><h2>Then I asked to build something from day one</h2><p>Tech4Dev was asking how nonprofits could afford good data systems. I joined that project with little data engineering behind me. It became Dalgo, an open-source data platform.</p></div>
-<ul class="roles">
-<li><h3>Lead data engineer and technical advisor</h3><span>April 2025 to September 2026</span>Led three engineers and stayed hands-on. Ran discovery with NGOs, then owned 30+ client relationships from design to deployment.</li>
-<li><h3>Data engineer and team lead</h3><span>October 2022 to April 2025</span>Learned Python to write a SurveyCTO connector for Airbyte, then kept going: CommCare, KoboToolbox, Avni and more. Mentored Code for GovTech students from 2023.</li>
-</ul></div>
-<div class="figs"><div><b>200+</b>pipelines built and maintained on Airbyte, dbt and Prefect</div><div><b>30+</b>NGOs using them</div><div><b>8+</b>Airbyte source connectors written</div></div>
-</div></section>
+<section class="leg" id="backend"><div class="in"><div>
+<span class="when">2019 to 2022</span><h2>I started in backend, with Elixir</h2>
+<p>My first plan was a PhD in astrophysics. I went to work instead, and spent three years on servers, sockets and billing systems.</p>
+<ul>
+<li><h3>Software developer, Glific</h3><small>Project Tech4Dev, June to October 2022</small>Features for a WhatsApp platform used by 100+ NGOs, and a live civic-issue dashboard in R and Shiny.</li>
+<li><h3>Software developer, Zuppler</h3><small>July 2021 to May 2022</small>Discount, billing and subscription services.</li>
+<li><h3>Product engineer, Functionary Labs</h3><small>November 2020 to June 2021</small>A template automation product with PDF export.</li>
+<li><h3>Elixir developer, Aplomb Tech</h3><small>July 2019 to October 2020</small>Moved a client’s Node.js system to Elixir.</li>
+<li><h3>B.Tech, Information Technology</h3><small>Army Institute of Technology, Pune, 2013 to 2017</small></li>
+</ul></div></div></section>
 
-<section class="band ai" id="ai"><div class="in">
-<div class="leg">
-<div><h2>Now I build software that itself uses AI</h2><p>It began as an experiment with Claude on one Dalgo feature. Then it changed how the team worked, and then what I worked on.</p></div>
-<ul class="roles">
-<li><h3>Senior software engineer, Sangam</h3><span>September 2026 to now</span>An open-source platform that helps Indian nonprofits find funders. We shipped four agents in about eleven weeks: Ask, Scout, Pitch and a news checker.</li>
-<li><h3>Chat with Data and the Dalgo MCP server</h3><span>2026</span>Plain-language questions over an NGO’s own warehouse, with every model call and tool traced.</li>
-<li><h3>Next: AI research</h3><span>The next six months</span>How agents reason, remember and improve over time. The curiosity is the one that pointed at astrophysics.</li>
-</ul></div>
-<div class="figs"><div><b>~4,000</b>funders researched by agents in one week</div><div><b>~7 sec</b>to score 3,301 funders, using rules instead of a model</div><div><b>4</b>agents built and shipped</div></div>
-</div></section>
+<section class="leg right" id="data"><div class="in"><div>
+<span class="when">2022 to 2026</span><h2>Then I asked to build something from day one</h2>
+<p>Tech4Dev was asking how nonprofits could afford good data systems. I joined with little data engineering behind me. It became Dalgo, an open-source data platform.</p>
+<ul>
+<li><h3>Lead data engineer and technical advisor</h3><small>April 2025 to September 2026</small>Led three engineers and stayed hands-on. Owned 30+ client relationships, from first conversation to deployment.</li>
+<li><h3>Data engineer and team lead</h3><small>October 2022 to April 2025</small>Built and maintained 200+ pipelines for 30+ NGOs. Learned Python to write one Airbyte connector, then wrote 8+. Mentored Code for GovTech students from 2023.</li>
+</ul></div></div></section>
 
-<section class="band" id="work"><div class="in">
+<section class="leg" id="ai"><div class="in"><div>
+<span class="when">2026 to now</span><h2>Now I build software that itself uses AI</h2>
+<p>It began as an experiment with Claude on one Dalgo feature. Then it changed how the team worked, and then what I worked on.</p>
+<ul>
+<li><h3>Senior software engineer, Sangam</h3><small>September 2026 to now</small>An open-source platform that helps Indian nonprofits find funders. We shipped four agents in about eleven weeks: Ask, Scout, Pitch and a news checker.</li>
+<li><h3>Chat with Data and the Dalgo MCP server</h3><small>2026</small>Plain-language questions over an NGO’s own warehouse, with every model call and tool traced.</li>
+<li><h3>Next: AI research</h3><small>The next six months</small>How agents reason, remember and improve over time. It is the same curiosity that once pointed at astrophysics.</li>
+</ul></div></div></section>
+
+<section class="sec" id="work"><div class="in">
 <h2>Selected work</h2>
 <ul class="work">
-<li><h3>Sangam</h3><p>Agents read the open web, cite every claim and save to Postgres. The model writes its own SQL, and code checks it before it runs. Matching is plain Python, so the same inputs always give the same answer.</p><small>LangGraph, FastAPI, Postgres, Next.js, Langfuse</small><div class="links"><a href="https://asksangam.org">Open the app</a><a href="https://github.com/project-tech4dev/sangam">Code</a><a href="https://wiki.asksangam.org">Wiki</a></div></li>
-<li><h3>Dalgo</h3><p>Brings an NGO’s scattered data into one warehouse, cleans it and puts it on a dashboard. 186 of my pull requests were merged across its public repositories as of December 2026.</p><small>Django, Airbyte, dbt, Prefect, Superset</small><div class="links"><a href="https://github.com/DalgoT4D/dalgo">Project</a><a href="https://github.com/DalgoT4D/dalgo-mcp">MCP server</a><a href="https://github.com/DalgoT4D/dalgo-core">AI dev toolkit</a></div></li>
-<li><h3>Virelia</h3><p>Privacy middleware for AI agents. It masks personal data in prompts and tool calls before a third-party model sees them, then puts the real values back. It runs fully on your machine.</p><small>Python, MCP, LangChain, Apache 2.0</small><div class="links"><a href="https://github.com/siddhant3030/virelia">Code</a></div></li>
-<li><h3>Airbyte connectors</h3><p>NGOs collect data in field survey tools, so I wrote connectors to bring it into Airbyte. SurveyCTO and CommCare were merged into Airbyte itself.</p><small>Python, open source</small><div class="links"><a href="https://github.com/airbytehq/airbyte/pull/19371">SurveyCTO</a><a href="https://github.com/airbytehq/airbyte/pull/20220">CommCare</a></div></li>
-<li><h3>Waterbody rejuvenation, A.T.E. Chandra Foundation</h3><p>One of the largest consulting projects I led. Our team joined data from Avni, Glific and an LMS: 101 dbt models, 500 data quality tests and more than 14 dashboards.</p><small>dbt, Airbyte, Superset</small><div class="links"><a href="https://projecttech4dev.org/waterbody-rejuvenation-project-a-t-e-chandra-foundation/">Case study</a><a href="https://github.com/DalgoT4D/dbt_atcef">Code</a></div></li>
-<li><h3>Sanitation data, SHRI</h3><p>Rebuilt a pipeline that broke every day. It removed 20 to 25 hours of manual work a week.</p><small>dbt, Airbyte, KoboToolbox</small><div class="links"><a href="https://projecttech4dev.org/flushing-out-inefficiencies-shri-dalgos-data-driven-approach-to-better-quality-sanitation/">Case study</a><a href="https://github.com/DalgoT4D/dbt_shri">Code</a></div></li>
+<li><div><h3 class="name">Sangam</h3><small>LangGraph, FastAPI, Postgres, Next.js, Langfuse</small></div><div><p>Agents read the open web, cite every claim and save to Postgres. They researched <span class="fig">about 4,000 funders in one week</span>. Matching is plain Python rules, which score 3,301 funders in about 7 seconds and always give the same answer.</p><div class="links"><a href="https://asksangam.org">Open the app</a><a href="https://github.com/project-tech4dev/sangam">Code</a><a href="https://wiki.asksangam.org">Wiki</a></div></div></li>
+<li><div><h3 class="name">Dalgo</h3><small>Django, Airbyte, dbt, Prefect, Superset</small></div><div><p>Brings an NGO’s scattered data into one warehouse, cleans it and puts it on a dashboard. <span class="fig">186 of my pull requests</span> were merged across its public repositories as of December 2026.</p><div class="links"><a href="https://github.com/DalgoT4D/dalgo">Project</a><a href="https://github.com/DalgoT4D/dalgo-mcp">MCP server</a><a href="https://github.com/DalgoT4D/dalgo-core">AI dev toolkit</a></div></div></li>
+<li><div><h3 class="name">Virelia</h3><small>Python, MCP, LangChain, Apache 2.0</small></div><div><p>Privacy middleware for AI agents. It masks personal data in prompts and tool calls before a third-party model sees them, then puts the real values back. It runs <span class="fig">fully on your machine</span>.</p><div class="links"><a href="https://github.com/siddhant3030/virelia">Code</a></div></div></li>
+<li><div><h3 class="name">Airbyte connectors</h3><small>Python, open source</small></div><div><p>NGOs collect data in field survey tools, so I wrote connectors to bring it into Airbyte. <span class="fig">SurveyCTO and CommCare</span> were merged into Airbyte itself.</p><div class="links"><a href="https://github.com/airbytehq/airbyte/pull/19371">SurveyCTO</a><a href="https://github.com/airbytehq/airbyte/pull/20220">CommCare</a></div></div></li>
+<li><div><h3 class="name">Waterbody rejuvenation</h3><small>A.T.E. Chandra Foundation</small></div><div><p>One of the largest consulting projects I led. Our team joined data from Avni, Glific and an LMS: <span class="fig">101 dbt models, 500 data quality tests</span> and more than 14 dashboards.</p><div class="links"><a href="https://projecttech4dev.org/waterbody-rejuvenation-project-a-t-e-chandra-foundation/">Case study</a><a href="https://github.com/DalgoT4D/dbt_atcef">Code</a></div></div></li>
+<li><div><h3 class="name">Sanitation data</h3><small>SHRI</small></div><div><p>Rebuilt a pipeline that broke every day. It removed <span class="fig">20 to 25 hours of manual work a week</span>.</p><div class="links"><a href="https://projecttech4dev.org/flushing-out-inefficiencies-shri-dalgos-data-driven-approach-to-better-quality-sanitation/">Case study</a><a href="https://github.com/DalgoT4D/dbt_shri">Code</a></div></div></li>
 </ul></div></section>
 
-<section class="band" id="writing" style="padding-top:0"><div class="in">
-<h2>Writing: {{COUNT}} posts</h2>
+<section class="sec" id="writing"><div class="in">
+<h2>{{COUNT}} posts, and how the topics changed</h2>
+{{BEADS}}
+<p id="say">Each bead is a post. Hover to see its title, click to read it.</p>
 <div class="tools" role="group" aria-label="Filter posts">{{CHIPS}}<input id="q" type="search" placeholder="Search posts" aria-label="Search posts"></div>
 <p id="none" role="status" hidden>No posts match. Try another word or topic.</p>
 {{POSTS}}
+<button type="button" id="more" hidden>Show all {{COUNT}} posts</button>
 </div></section>
 
-<section class="band notes" id="resources"><div class="in">
+<section class="sec" id="resources"><div class="in">
 <h2>Resources and talks</h2>
 <div class="cols">
 <div><h3>Talk</h3><ul><li><a href="https://www.youtube.com/watch?v=drnWxYQvAlY">Optimizing NGO data pipelines</a><small>IndiaFOSS 2024, video</small></li></ul></div>
@@ -137,33 +87,14 @@ footer{background:#111;color:#fff}footer .links{margin-top:20px;font-size:19px}
 <li><a href="https://github.com/siddhant3030/ai-learnings/tree/HEAD/research">Research notes</a><small>Context, memory, Graph RAG, tool calling</small></li>
 <li><a href="https://github.com/siddhant3030/ai-learnings/tree/HEAD/docs/langgraph-langchain">LangGraph and LangChain</a><small>Core concepts and when to use which</small></li>
 <li><a href="https://github.com/siddhant3030/ai-learnings/tree/HEAD/pm">AI for product managers</a><small>Workflows, prompts, a learning roadmap</small></li></ul></div>
-</div></div></section>
+</div></section>
 </main>
-<footer class="band" id="contact"><div class="in">
+<footer id="contact"><div class="in">
 <h2>Say hello</h2>
-<div class="links"><a href="mailto:ssiddhant3030@gmail.com">ssiddhant3030@gmail.com</a><a href="https://github.com/siddhant3030">GitHub</a><a href="https://linkedin.com/in/ssiddhant">LinkedIn</a><a href="https://ssiddhant3030.substack.com">Substack</a><a href="https://medium.com/@ssiddhant3030">Medium</a></div>
+<a class="mail" href="mailto:ssiddhant3030@gmail.com">ssiddhant3030@gmail.com</a>
+<div class="links"><a href="https://github.com/siddhant3030">GitHub</a><a href="https://linkedin.com/in/ssiddhant">LinkedIn</a><a href="https://ssiddhant3030.substack.com">Substack</a><a href="https://medium.com/@ssiddhant3030">Medium</a></div>
 </div></footer>
-<script>
-{
-  const q = document.getElementById('q'), chips = [...document.querySelectorAll('[data-f]')], years = [...document.querySelectorAll('.year')];
-  let topic = '';
-  const run = () => {
-    const words = q.value.toLowerCase().split(/\s+/).filter(Boolean);
-    let shown = 0;
-    for (const y of years) {
-      let n = 0;
-      for (const li of y.querySelectorAll('li')) {
-        const text = li.textContent.toLowerCase();
-        li.hidden = (topic && li.dataset.t !== topic) || !words.every(w => text.includes(w));
-        if (!li.hidden) n++;
-      }
-      y.hidden = !n; shown += n;
-    }
-    document.getElementById('none').hidden = shown > 0;
-  };
-  for (const c of chips) c.onclick = () => { topic = c.dataset.f; chips.forEach(x => x.setAttribute('aria-pressed', x === c)); run(); };
-  q.oninput = run;
-}
-</script>
+<script src="assets/site.js"></script>
+<script src="assets/threads.js"></script>
 </body>
 </html>

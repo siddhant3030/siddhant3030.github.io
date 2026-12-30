@@ -2,6 +2,7 @@
 """Builds index.html from template.html and posts.json. Run: python3 build.py"""
 import json, html
 from itertools import groupby
+from math import sin
 from pathlib import Path
 
 HERE = Path(__file__).parent
@@ -9,75 +10,48 @@ esc = html.escape
 MONTHS = 'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split()
 TOPICS = {'ai': 'AI agents', 'data': 'Data engineering', 'backend': 'Backend', 'field': 'Field notes', 'personal': 'Personal'}
 
-# id of the section it opens, name, date, position on the wide map, line, label side
-STATIONS = [
-    ('backend', 'Aplomb Tech', '2019', 60, 350, 'backend', 'below'),
-    ('backend', 'Functionary Labs', '2020', 235, 350, 'backend', 'below'),
-    ('backend', 'Zuppler', '2021', 355, 350, 'backend', 'below'),
-    ('backend', 'Glific', '2022', 460, 350, 'change', 'below'),
-    ('data', 'First connector', '2022', 655, 230, 'data', 'below'),
-    ('data', 'Team lead', '2022', 758, 230, 'data', 'below'),
-    ('data', 'Technical advisor', '2025', 870, 230, 'change', 'below'),
-    ('ai', 'Chat with Data', '2026', 1010, 110, 'ai', 'above'),
-    ('ai', 'Sangam', '2026', 1115, 110, 'ai', 'above'),
-]
-
-def dot(x, y, line):
-    r = 13 if line == 'change' else 9
-    return f'<circle class="stop {line}" cx="{x}" cy="{y}" r="{r}"/>'
-
-def label(x, y, name, when, anchor):
-    return f'<text x="{x}" y="{y}" text-anchor="{anchor}"><tspan class="n">{esc(name)}</tspan><tspan class="w" x="{x}" dy="20">{when}</tspan></text>'
-
-def wide():
-    route = 'M60 350H460L580 230H870L990 110H1115'
-    o = ['<svg class="map wide" viewBox="46 30 1204 380" role="group" aria-label="Career map: backend, then data engineering, then AI agents">',
-         '<path class="plan" d="M60 110H1235"/>',
-         '<path class="l-backend" d="M60 350H460"/><path class="l-data" d="M460 350L580 230H870"/><path class="l-ai" d="M870 230L990 110H1115"/>',
-         f'<circle class="train" r="5"><animateMotion dur="16s" repeatCount="indefinite" path="{route}"/></circle>',
-         '<text class="line" x="50" y="318">Backend</text><text class="line" x="592" y="198">Data engineering</text><text class="line" x="996" y="152">AI agents</text>',
-         '<circle class="stop plan-stop" cx="60" cy="110" r="9"/>' + label(50, 60, 'Astrophysics', 'the first plan', 'start'),
-         '<circle class="stop plan-stop" cx="1235" cy="110" r="9"/>' + label(1245, 60, 'AI research', 'next', 'end')]
-    for sec, name, when, x, y, line, side in STATIONS:
-        first = x == 60
-        o.append(f'<a href="#{sec}">{dot(x, y, line)}{label(50 if first else x, y + 38 if side == "below" else y - 50, name, when, "start" if first else "middle")}</a>')
-    return ''.join(o) + '</svg>'
-
-def tall():
-    X = {'backend': 28, 'data': 78, 'ai': 128}
-    ys = [130 + i * 62 for i in range(len(STATIONS))]
-    end = ys[-1] + 70
-    o = [f'<svg class="map tall" viewBox="0 0 360 {end + 36}" role="group" aria-label="Career map: backend, then data engineering, then AI agents">',
-         f'<path class="plan" d="M128 40V{end}"/>',
-         f'<path class="l-backend" d="M28 {ys[0]}V{ys[3]}"/><path class="l-data" d="M28 {ys[3]}L78 {ys[3]+50}V{ys[6]}"/><path class="l-ai" d="M78 {ys[6]}L128 {ys[6]+50}V{ys[8]}"/>',
-         '<circle class="stop plan-stop" cx="128" cy="40" r="9"/>' + label(160, 38, 'Astrophysics', 'the first plan', 'start'),
-         f'<circle class="stop plan-stop" cx="128" cy="{end}" r="9"/>' + label(160, end - 2, 'AI research', 'next', 'start')]
-    for (sec, name, when, _, _, line, _), y, i in zip(STATIONS, ys, range(9)):
-        x = X['backend'] if i < 4 else X['data'] if i < 7 else X['ai']
-        o.append(f'<a href="#{sec}">{dot(x, y, line)}{label(160, y - 2, name, when, "start")}</a>')
-    return ''.join(o) + '</svg>'
-
-def posts():
-    items = sorted(json.loads((HERE / 'posts.json').read_text()), key=lambda p: p['date'], reverse=True)
-    o = []
+def rows(items):
+    o, i = [], 0
     for year, group in groupby(items, key=lambda p: p['date'][:4]):
-        group = list(group)
-        rows = ''
+        li = ''
         for p in group:
             (src, url), *also = p['links']
             extra = ''.join(f' and <a href="{esc(u)}">{esc(s)}</a>' for s, u in also)
-            rows += (f'<li data-t="{p["topic"]}"><time datetime="{p["date"]}">{int(p["date"][8:])} {MONTHS[int(p["date"][5:7]) - 1]}</time>'
-                     f'<div><a class="t" href="{esc(url)}">{esc(p["title"])}</a><small>{TOPICS[p["topic"]]}, on {esc(src)}{extra}</small></div></li>')
-        o.append(f'<section class="year"><h3>{year}</h3><ul>{rows}</ul></section>')
-    chips = '<button type="button" id="f-all" data-f="" aria-pressed="true">All ' + str(len(items)) + '</button>' + ''.join(
-        f'<button type="button" id="f-{k}" data-f="{k}" aria-pressed="false">{v} {sum(p["topic"] == k for p in items)}</button>' for k, v in TOPICS.items())
-    return ''.join(o), chips, str(len(items))
+            li += (f'<li class="{p["topic"]}" data-t="{p["topic"]}" data-i="{i}"><time datetime="{p["date"]}">{int(p["date"][8:])} {MONTHS[int(p["date"][5:7]) - 1]}</time>'
+                   f'<div><a class="t" href="{esc(url)}">{esc(p["title"])}</a><small>{TOPICS[p["topic"]]}, on {esc(src)}{extra}</small></div></li>')
+            i += 1
+        o.append(f'<section class="year"><h3>{year}</h3><ul>{li}</ul></section>')
+    return ''.join(o)
+
+def beads(items):
+    """One thread per topic, one bead per post, oldest on the left."""
+    left, right, top, gap = 150, 1262, 34, 56
+    step = (right - left) / (len(items) - 1)
+    line = lambda row, x: top + row * gap + 9 * sin(x / 95 + row * 1.7)
+    o = ['<svg class="beads" viewBox="0 0 1280 312" role="group" aria-label="Posts by topic, oldest to newest">']
+    for r, (k, name) in enumerate(TOPICS.items()):
+        pts = ' '.join(f'{x},{line(r, x):.1f}' for x in range(left - 14, right + 15, 6))
+        o.append(f'<g class="{k}"><path d="M{pts.replace(" ", "L")}" style="stroke:var(--t)"/><text x="0" y="{line(r, left - 14) + 5:.0f}">{name}</text></g>')
+    seen = None
+    for n, (i, p) in enumerate(reversed(list(enumerate(items)))):
+        x, year = left + n * step, p['date'][:4]
+        if year != seen:
+            seen = year
+            if year != '2019':
+                o.append(f'<text x="{x:.0f}" y="308" text-anchor="middle">{year}</text>')
+        y = line(list(TOPICS).index(p['topic']), x)
+        o.append(f'<a class="bead {p["topic"]}" data-i="{i}" href="{esc(p["links"][0][1])}" aria-label="{esc(p["title"])}, {year}"><circle class="hit" cx="{x:.1f}" cy="{y:.1f}" r="13"/><circle class="dot" cx="{x:.1f}" cy="{y:.1f}" r="5.5" style="fill:var(--t)"/></a>')
+    return ''.join(o) + '</svg>'
 
 if __name__ == '__main__':
+    items = sorted(json.loads((HERE / 'posts.json').read_text()), key=lambda p: p['date'], reverse=True)
     page = (HERE / 'template.html').read_text()
-    rows, chips, n = posts()
-    for key, val in {'MAP': wide() + tall(), 'POSTS': rows, 'CHIPS': chips, 'COUNT': n}.items():
+    chips = '<button type="button" id="f-all" data-f="" aria-pressed="true">All</button>' + ''.join(
+        f'<button type="button" id="f-{k}" data-f="{k}" aria-pressed="false">{v}</button>' for k, v in TOPICS.items())
+    parts = {'POSTS': rows(items), 'CHIPS': chips, 'COUNT': str(len(items)), 'BEADS': beads(items),
+             'LATEST': f'<a href="{esc(items[0]["links"][0][1])}">{esc(items[0]["title"])}</a>'}
+    for key, val in parts.items():
         assert '{{' + key + '}}' in page, key
         page = page.replace('{{' + key + '}}', val)
     (HERE / 'index.html').write_text(page)
-    print(f'index.html built with {n} posts')
+    print(f'index.html built with {len(items)} posts')
