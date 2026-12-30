@@ -1,0 +1,537 @@
+[
+ {
+  "title": "Reflections on My Journey at Tech4Dev",
+  "date": "2026-12-24",
+  "links": [
+   [
+    "Tech4Dev",
+    "https://projecttech4dev.org/reflections-on-my-journey-at-tech4dev/"
+   ]
+  ],
+  "topic": "personal"
+ },
+ {
+  "title": "We asked an AI to research 4k funders in a week. Here is what happened.",
+  "date": "2026-12-09",
+  "links": [
+   [
+    "Tech4Dev",
+    "https://projecttech4dev.org/we-asked-an-ai-to-research-4k-funders-in-a-week-here-is-what-happened/"
+   ]
+  ],
+  "topic": "ai"
+ },
+ {
+  "title": "Designing Sangam: Balancing AI Intelligence with Code Reliability",
+  "date": "2026-12-09",
+  "links": [
+   [
+    "Tech4Dev",
+    "https://projecttech4dev.org/designing-sangam-balancing-ai-intelligence-with-code-reliability/"
+   ]
+  ],
+  "topic": "ai"
+ },
+ {
+  "title": "Sangam: one place to find who funds what in India’s social sector",
+  "date": "2026-12-09",
+  "links": [
+   [
+    "Tech4Dev",
+    "https://projecttech4dev.org/sangam-one-place-to-find-who-funds-what-in-indias-social-sector/"
+   ]
+  ],
+  "topic": "ai"
+ },
+ {
+  "title": "The engineering architecture behind Sangam",
+  "date": "2026-12-09",
+  "links": [
+   [
+    "Tech4Dev",
+    "https://projecttech4dev.org/sangams-agents-explained/"
+   ]
+  ],
+  "topic": "ai"
+ },
+ {
+  "title": "Sangam Scout · Model Trial Case Study · Langfuse Traces",
+  "date": "2026-12-04",
+  "links": [
+   [
+    "Tech4Dev",
+    "https://projecttech4dev.org/sangam-scout-%c2%b7-model-trial-case-study-%c2%b7-langfuse-traces/"
+   ],
+   [
+    "Substack",
+    "https://ssiddhant3030.substack.com/p/sangam-scout-model-trial-case-study"
+   ]
+  ],
+  "topic": "ai"
+ },
+ {
+  "title": "Write down the why: nine weeks of giving Claude a memory",
+  "date": "2026-12-01",
+  "links": [
+   [
+    "Substack",
+    "https://ssiddhant3030.substack.com/p/write-down-the-why-nine-weeks-of"
+   ]
+  ],
+  "topic": "ai"
+ },
+ {
+  "title": "How tracing every run became our path to self-improving AI agents",
+  "date": "2026-11-29",
+  "links": [
+   [
+    "Tech4Dev",
+    "https://projecttech4dev.org/how-tracing-every-run-became-our-path-to-self-improving-ai-agents/"
+   ],
+   [
+    "Substack",
+    "https://ssiddhant3030.substack.com/p/how-tracing-every-run-became-our"
+   ]
+  ],
+  "topic": "ai"
+ },
+ {
+  "title": "How we cut token usage in our agents",
+  "date": "2026-11-19",
+  "links": [
+   [
+    "Tech4Dev",
+    "https://projecttech4dev.org/how-we-cut-token-usage-in-our-agents/"
+   ],
+   [
+    "Substack",
+    "https://ssiddhant3030.substack.com/p/how-we-cut-token-usage-in-our-agents"
+   ]
+  ],
+  "topic": "ai"
+ },
+ {
+  "title": "Less Is More: What Pruning Context Taught Us About Agents",
+  "date": "2026-11-19",
+  "links": [
+   [
+    "Substack",
+    "https://ssiddhant3030.substack.com/p/less-is-more-what-pruning-context"
+   ]
+  ],
+  "topic": "ai"
+ },
+ {
+  "title": "Can AI Help Nonprofits Find the Right Funders? Lessons from Building AI Agents",
+  "date": "2026-11-11",
+  "links": [
+   [
+    "Tech4Dev",
+    "https://projecttech4dev.org/can-ai-help-nonprofits-find-the-right-funders-lessons-from-building-ai-agents/"
+   ]
+  ],
+  "topic": "ai"
+ },
+ {
+  "title": "Building Dalgo’s AI Copilot: From User Questions to a Stateful, Multi-Agent Architecture",
+  "date": "2026-09-24",
+  "links": [
+   [
+    "Tech4Dev",
+    "https://projecttech4dev.org/building-dalgos-ai-copilot-from-user-questions-to-a-stateful-multi-agent-architecture/"
+   ]
+  ],
+  "topic": "ai"
+ },
+ {
+  "title": "Understanding the Fundraising Challenge for Grassroots CSOs",
+  "date": "2026-09-08",
+  "links": [
+   [
+    "Tech4Dev",
+    "https://projecttech4dev.org/understanding-the-fundraising-challenge-for-grassroots-csos/"
+   ]
+  ],
+  "topic": "field"
+ },
+ {
+  "title": "Inside a Chat with Data Turn: The Agentic Loop in Action",
+  "date": "2026-07-19",
+  "links": [
+   [
+    "Substack",
+    "https://ssiddhant3030.substack.com/p/inside-a-chat-with-data-turn-the"
+   ]
+  ],
+  "topic": "ai"
+ },
+ {
+  "title": "The Game That Kept Me Going",
+  "date": "2026-07-05",
+  "links": [
+   [
+    "Substack",
+    "https://ssiddhant3030.substack.com/p/the-game-that-kept-me-going"
+   ]
+  ],
+  "topic": "personal"
+ },
+ {
+  "title": "What Breaking Down Taught Me About Moving Forward",
+  "date": "2026-06-28",
+  "links": [
+   [
+    "Tech4Dev",
+    "https://projecttech4dev.org/what-breaking-down-taught-me-about-moving-forward/"
+   ],
+   [
+    "Substack",
+    "https://ssiddhant3030.substack.com/p/what-breaking-down-taught-me-about"
+   ]
+  ],
+  "topic": "personal"
+ },
+ {
+  "title": "What I Learned Building an MCP Server for Dalgo",
+  "date": "2026-06-08",
+  "links": [
+   [
+    "Substack",
+    "https://ssiddhant3030.substack.com/p/what-i-learned-building-an-mcp-server"
+   ]
+  ],
+  "topic": "ai"
+ },
+ {
+  "title": "How the Dalgo Team Uses AI-Assisted Development Workflows",
+  "date": "2026-05-11",
+  "links": [
+   [
+    "Tech4Dev",
+    "https://projecttech4dev.org/how-the-dalgo-team-uses-ai-assisted-development-workflows/"
+   ],
+   [
+    "Substack",
+    "https://ssiddhant3030.substack.com/p/how-we-set-up-ai-assisted-development"
+   ]
+  ],
+  "topic": "ai"
+ },
+ {
+  "title": "Building Software in the AI Era: What Actually Works",
+  "date": "2026-03-10",
+  "links": [
+   [
+    "Tech4Dev",
+    "https://projecttech4dev.org/building-software-in-the-ai-era-what-actually-works/"
+   ],
+   [
+    "Substack",
+    "https://ssiddhant3030.substack.com/p/building-software-in-the-ai-era-what"
+   ]
+  ],
+  "topic": "ai"
+ },
+ {
+  "title": "Two Weeks, Four Sprints, Endless Stories",
+  "date": "2025-09-24",
+  "links": [
+   [
+    "Tech4Dev",
+    "https://projecttech4dev.org/two-weeks-four-sprints-endless-stories/"
+   ]
+  ],
+  "topic": "field"
+ },
+ {
+  "title": "A Week With MAD",
+  "date": "2025-08-10",
+  "links": [
+   [
+    "Tech4Dev",
+    "https://projecttech4dev.org/a-week-with-mad/"
+   ]
+  ],
+  "topic": "field"
+ },
+ {
+  "title": "Flushing Out Inefficiencies: SHRI & Dalgo’s Data-Driven Approach to Deliver High Quality Sanitation Services",
+  "date": "2025-03-04",
+  "links": [
+   [
+    "Tech4Dev",
+    "https://projecttech4dev.org/flushing-out-inefficiencies-shri-dalgos-data-driven-approach-to-better-quality-sanitation/"
+   ]
+  ],
+  "topic": "data"
+ },
+ {
+  "title": "JAN 2025 – Dalgo Sprint In Mahabalipuram",
+  "date": "2025-01-26",
+  "links": [
+   [
+    "Tech4Dev",
+    "https://projecttech4dev.org/jan-2025-dalgo-sprint-in-mahabalipuram/"
+   ]
+  ],
+  "topic": "field"
+ },
+ {
+  "title": "Jal Jeevan Mission – Arghyam",
+  "date": "2024-11-07",
+  "links": [
+   [
+    "Tech4Dev",
+    "https://projecttech4dev.org/jal-jeevan-mission-arghyam/"
+   ],
+   [
+    "Medium",
+    "https://medium.com/@ssiddhant3030/jal-jeevan-mission-arghyam-4bc379c0ff47"
+   ]
+  ],
+  "topic": "data"
+ },
+ {
+  "title": "DCP Sprint in Mumbai followed by multiple meetings",
+  "date": "2024-09-02",
+  "links": [
+   [
+    "Tech4Dev",
+    "https://projecttech4dev.org/dcp-sprint-in-mumbai-followed-by-multiple-meetings/"
+   ],
+   [
+    "Medium",
+    "https://medium.com/@ssiddhant3030/dcp-sprint-in-mumbai-followed-by-multiple-meetings-54b3fa2f2d45"
+   ]
+  ],
+  "topic": "field"
+ },
+ {
+  "title": "Enhancing Superset with Custom Logic, Image Integration, and URL Parameterization",
+  "date": "2024-08-17",
+  "links": [
+   [
+    "Tech4Dev",
+    "https://projecttech4dev.org/enhancing-superset-with-custom-logic-image-integration-and-url-parameterization/"
+   ]
+  ],
+  "topic": "data"
+ },
+ {
+  "title": "Bangalore Sprint – First NGO’s Sprint for Dalgo and Quarterly Review",
+  "date": "2024-07-21",
+  "links": [
+   [
+    "Tech4Dev",
+    "https://projecttech4dev.org/bangalore-sprint-first-ngos-sprint-for-dalgo-and-quarterly-review/"
+   ]
+  ],
+  "topic": "field"
+ },
+ {
+  "title": "Waterbody Rejuvenation Project – A.T.E. Chandra Foundation",
+  "date": "2024-07-09",
+  "links": [
+   [
+    "Tech4Dev",
+    "https://projecttech4dev.org/waterbody-rejuvenation-project-a-t-e-chandra-foundation/"
+   ],
+   [
+    "Medium",
+    "https://medium.com/swlh/a-t-e-chandra-foundation-623e27b51a2a"
+   ]
+  ],
+  "topic": "data"
+ },
+ {
+  "title": "Exploring Data Integration with PyAirbyte and Airbyte Connectors",
+  "date": "2024-06-01",
+  "links": [
+   [
+    "Tech4Dev",
+    "https://projecttech4dev.org/exploring-data-integration-with-pyairbyte-and-airbyte-connectors/"
+   ],
+   [
+    "Medium",
+    "https://medium.com/@ssiddhant3030/exploring-data-integration-with-pyairbyte-and-airbyte-connectors-965673b7042e"
+   ]
+  ],
+  "topic": "data"
+ },
+ {
+  "title": "Building a India and District Metric Map on the Superset Dashboard",
+  "date": "2024-03-30",
+  "links": [
+   [
+    "Tech4Dev",
+    "https://projecttech4dev.org/building-a-india-and-district-metric-map-on-the-superset-dashboard/"
+   ]
+  ],
+  "topic": "data"
+ },
+ {
+  "title": "Struggling to pull data from SurveyCTO, Commcare, Kobotoolbox and AVNI? Dalgo can help!",
+  "date": "2024-03-30",
+  "links": [
+   [
+    "Tech4Dev",
+    "https://projecttech4dev.org/struggling-to-pull-data-from-surveycto-commcare-kobotoolbox-and-avni-dalgo-can-help/"
+   ]
+  ],
+  "topic": "data"
+ },
+ {
+  "title": "First two days in Kenya Sprint",
+  "date": "2024-02-20",
+  "links": [
+   [
+    "Tech4Dev",
+    "https://projecttech4dev.org/first-two-days-in-kenya-sprint/"
+   ]
+  ],
+  "topic": "field"
+ },
+ {
+  "title": "DDP: Recent Progress and Collaborations",
+  "date": "2023-07-01",
+  "links": [
+   [
+    "Tech4Dev",
+    "https://projecttech4dev.org/ddp-recent-progress-and-collaborations/"
+   ]
+  ],
+  "topic": "data"
+ },
+ {
+  "title": "Empowering Youth, Transforming Lives: The impact of Lend a Hand India",
+  "date": "2023-05-24",
+  "links": [
+   [
+    "Tech4Dev",
+    "https://projecttech4dev.org/empowering-youth-transforming-lives-the-impact-of-lend-a-hand-india/"
+   ]
+  ],
+  "topic": "field"
+ },
+ {
+  "title": "DDP – Learning from NGO’s",
+  "date": "2023-04-04",
+  "links": [
+   [
+    "Tech4Dev",
+    "https://projecttech4dev.org/ddp-learning-from-ngos/"
+   ]
+  ],
+  "topic": "data"
+ },
+ {
+  "title": "Dev Data Platform – January Recap",
+  "date": "2023-02-11",
+  "links": [
+   [
+    "Tech4Dev",
+    "https://projecttech4dev.org/dev-data-platform-january-recap/"
+   ]
+  ],
+  "topic": "data"
+ },
+ {
+  "title": "My journey through building a Data Pipeline + Thoughts on Jaipur Sprint",
+  "date": "2022-12-20",
+  "links": [
+   [
+    "Tech4Dev",
+    "https://projecttech4dev.org/my-journey-through-building-a-data-pipeline/"
+   ]
+  ],
+  "topic": "data"
+ },
+ {
+  "title": "R Mapping and Leaflet",
+  "date": "2022-07-26",
+  "links": [
+   [
+    "Glific",
+    "https://glific.org/r-mapping-and-leaflet/"
+   ]
+  ],
+  "topic": "data"
+ },
+ {
+  "title": "Google ASR",
+  "date": "2022-07-25",
+  "links": [
+   [
+    "Glific",
+    "https://glific.org/google-asr/"
+   ]
+  ],
+  "topic": "backend"
+ },
+ {
+  "title": "AWS: SSL/TLS Certificates",
+  "date": "2020-07-27",
+  "links": [
+   [
+    "Medium",
+    "https://medium.com/@ssiddhant3030/aws-ssl-tls-certificates-53d259ad42de"
+   ]
+  ],
+  "topic": "backend"
+ },
+ {
+  "title": "AWS: What Is Load Balancing?",
+  "date": "2020-07-23",
+  "links": [
+   [
+    "Medium",
+    "https://medium.com/swlh/aws-what-is-load-balancing-cc087f7b26d8"
+   ]
+  ],
+  "topic": "backend"
+ },
+ {
+  "title": "Push Notification with Elixir and iOS",
+  "date": "2020-07-06",
+  "links": [
+   [
+    "Medium",
+    "https://blog.devgenius.io/push-notification-with-elixir-and-ios-6c2f80b0c946"
+   ]
+  ],
+  "topic": "backend"
+ },
+ {
+  "title": "Log Postgres Running Queries -Docker",
+  "date": "2020-04-27",
+  "links": [
+   [
+    "Medium",
+    "https://medium.com/swlh/log-postgres-running-queries-docker-c5d1d9037833"
+   ]
+  ],
+  "topic": "backend"
+ },
+ {
+  "title": "Websockets and Channels",
+  "date": "2020-01-16",
+  "links": [
+   [
+    "Medium",
+    "https://medium.com/@ssiddhant3030/websockets-and-channels-1cc5f7606272"
+   ]
+  ],
+  "topic": "backend"
+ },
+ {
+  "title": "Database Systems: An Introduction",
+  "date": "2019-12-03",
+  "links": [
+   [
+    "Medium",
+    "https://medium.com/swlh/database-systems-an-introduction-a7edc2673275"
+   ]
+  ],
+  "topic": "backend"
+ }
+]
