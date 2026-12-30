@@ -101,7 +101,7 @@
     // Where the threads sit for each section: shape, x, y, scale, opacity, turn, tilt, colour
     const BLUE = [.55, .69, 1], SAND = [.95, .76, .56], CORAL = [1, .52, .39], PEARL = [.93, .86, .8];
     const looks = {
-      top: [0, 0, .27, .9, 1, -.12, .1, CORAL], intro: [0, 0, 0, 1.05, .16, .1, .1, PEARL], backend: [1, .86, 0, .6, 1, .62, .42, BLUE], data: [2, -.88, 0, .62, 1, .2, .12, SAND],
+      top: [0, 0, .27, .9, 1, -.12, .1, CORAL], intro: [0, .885, 0, .43, innerWidth > 860 ? .85 : .25, .1, .1, CORAL], backend: [1, .86, 0, .6, 1, .62, .42, BLUE], data: [2, -.88, 0, .62, 1, .2, .12, SAND],
       ai: [3, .84, 0, .7, 1, .5, .3, CORAL], strengths: [3, .84, .2, .8, 0, .7, .3, CORAL], work: [3, .66, .3, .9, 0, .9, .3, CORAL], writing: [4, 0, -.68, 1, 0, 0, .35, PEARL], resources: [4, 0, -.68, 1, 0, 0, .35, CORAL], contact: [4, 0, -.68, 1, .8, 0, .35, CORAL]
     };
     const stops = Object.entries(looks).map(([id, v]) => ({ el: document.getElementById(id), v }));
@@ -123,6 +123,7 @@
       let [x, y, sc, al, yaw, tilt] = v;
       if (narrow.matches) { const h = i ? 0 : 1 - k; x *= .04; y = lerp(y, .4, h); sc = lerp(sc * .62 * Math.min(1, W / H * 1.75), W / H * .59, h); al *= lerp(.34, 1, h); }
       else { const f = Math.min(1.12, W / H / 1.5); x *= f; sc *= f; }
+      if (i > 0 && i < 4) al *= 1 - .6 * Math.sin(Math.PI * k);   // dim while crossing behind text
       px += (mx - px) * .05; py += (my - py) * .05;
       const T = still.matches ? 3.2 : now / 1000;
       yaw += px * .22 + Math.sin(T * .16) * .09; tilt += py * .12;
