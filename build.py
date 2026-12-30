@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Builds index.html from template.html and posts.json. Run: python3 build.py"""
-import json, html
+import hashlib, html, json, re
 from itertools import groupby
 from math import sin
 from pathlib import Path
@@ -88,5 +88,8 @@ if __name__ == '__main__':
     for key, val in parts.items():
         assert '{{' + key + '}}' in page, key
         page = page.replace('{{' + key + '}}', val)
+    # Stamp css and js with their content, so browsers fetch a new copy after every change
+    stamp = lambda m: f'{m[1]}?v={hashlib.md5((HERE / m[1]).read_bytes()).hexdigest()[:8]}"'
+    page = re.sub(r'(assets/[\w-]+\.(?:css|js))"', stamp, page)
     (HERE / 'index.html').write_text(page)
     print(f'index.html built with {len(items)} posts')
